@@ -1,0 +1,6 @@
+numpy>=1.24
+opencv-python>=4.9
+mediapipe==0.10.9
+keras-facenet>=0.3
+PyQt5>=5.15
+matplotlib>=3.8
